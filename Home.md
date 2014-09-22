@@ -1,2 +1,2 @@
-# Documentation for the glm-parser project
+# glm-parser
 
