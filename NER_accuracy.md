@@ -106,3 +106,31 @@ accuracy:  92.83%; precision:  64.17%; recall:  68.13%; FB1:  66.09
               ORG: precision:  52.31%; recall:  50.56%; FB1:  51.42  1296
               PER: precision:  68.14%; recall:  75.57%; FB1:  71.66  2043
 
+10)
+iterations - 3
+
+processed 51578 tokens with 5942 phrases; found: 5830 phrases; correct: 4688.
+
+num_NER_tags: 1936.00%; correct_tags: 49642.00%; tokens: 51578.00%;
+
+accuracy:  96.25%; precision:  80.41%; recall:  78.90%; FB1:  79.65
+
+              LOC: precision:  83.99%; recall:  82.53%; FB1:  83.25  1805
+             MISC: precision:  72.16%; recall:  73.64%; FB1:  72.89  941
+              ORG: precision:  73.66%; recall:  66.74%; FB1:  70.03  1215
+              PER: precision:  85.50%; recall:  86.75%; FB1:  86.12  1869
+11) 
+iterations - 5
+
+processed 51578 tokens with 5942 phrases; found: 5886 phrases; correct: 4712.
+
+num_NER_tags: 1854.00%; correct_tags: 49724.00%; tokens: 51578.00%;
+ 
+accuracy:  96.41%; precision:  80.05%; recall:  79.30%; FB1:  79.68
+
+              LOC: precision:  84.72%; recall:  83.61%; FB1:  84.16  1813
+             MISC: precision:  70.76%; recall:  72.45%; FB1:  71.60  944
+              ORG: precision:  71.89%; recall:  69.80%; FB1:  70.83  1302
+              PER: precision:  86.04%; recall:  85.34%; FB1:  85.69  1827
+
+
