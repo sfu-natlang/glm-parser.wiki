@@ -134,3 +134,16 @@ accuracy:  96.41%; precision:  80.05%; recall:  79.30%; FB1:  79.68
               PER: precision:  86.04%; recall:  85.34%; FB1:  85.69  1827
 
 
+12) (july 13th)
+iterations - 10
+
+processed 51578 tokens with 5942 phrases; found: 5793 phrases; correct: 4992.
+
+num_NER_tags: 1402.00%; correct_tags: 50176.00%; tokens: 51578.00%;
+ 
+accuracy:  97.28%; precision:  86.17%; recall:  84.01%; FB1:  85.08
+
+              LOC: precision:  89.92%; recall:  84.98%; FB1:  87.38  1736
+             MISC: precision:  85.30%; recall:  83.08%; FB1:  84.18  898
+              ORG: precision:  78.67%; recall:  77.03%; FB1:  77.84  1313
+              PER: precision:  88.41%; recall:  88.60%; FB1:  88.50  1846
