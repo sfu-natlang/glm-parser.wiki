@@ -131,5 +131,3 @@ Sentence length: 24
 Time usage: 2.919980
 Sentence 7
 Segmentation fault
-
-
