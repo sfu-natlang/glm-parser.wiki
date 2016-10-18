@@ -20,6 +20,8 @@ Log:
 2016-10-18 11:57:24,523 NER [INFO]: Evaluation data loaded
 2016-10-18 12:01:04,197 NER [INFO]: Total evaluation Time(seconds): 219.674527
 
+conlleval.pl:
+
 processed 51578 tokens with 5942 phrases; found: 5810 phrases; correct: 5017.
 num_NER_tags: 1376.00%; correct_tags: 50202.00%; tokens: 51578.00%; accuracy:  97.33%; precision:  86.35%; recall:  84.43%; FB1:  85.38
               LOC: precision:  89.99%; recall:  85.68%; FB1:  87.79  1749
