@@ -8,5 +8,5 @@
   * [2014](https://github.com/sfu-natlang/glm-parser/wiki/logs2014)
   * [2015](https://github.com/sfu-natlang/glm-parser/wiki/logs2015)
   * [2016](https://github.com/sfu-natlang/glm-parser/wiki/logs2016)
-  * [NER Accuracy](https://github.com/sfu-natlang/glm-parser/wiki/NER_accuracy)
+  * [NER](https://github.com/sfu-natlang/glm-parser/wiki/NER)
 * [License](https://github.com/sfu-natlang/glm-parser/blob/master/LICENSE)
